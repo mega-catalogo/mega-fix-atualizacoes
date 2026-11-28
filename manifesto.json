@@ -1,6 +1,5 @@
 {
-  "version": "catalogo-v2",
-  "zip_url": "https://github.com/mega-catalogo/mega-fix-atualizacoes/releases/download/catalogo-v2/CATALOGO_PUBLICO_MEGA_FIX.zip",
-  "sha256": "6421f27da7e874fdd0f4d3f01c0345ace0a37c8394319bec5188287889ceb8d4"
+  "manifesto_url": "https://raw.githubusercontent.com/mega-catalogo/mega-fix-atualizacoes/main/manifesto_teste.json"
 }
+
 
