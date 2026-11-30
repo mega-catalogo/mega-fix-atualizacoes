@@ -1,11 +1,10 @@
 
-$p = "$env:USERPROFILE\Desktop\MegaFix_2_0_MVP\CATALOGO_PARA_CLIENTES\CATALOGO_PUBLICO_MEGA_FIX.zip"
+{
+  "version": "catalogo-v5",
+  "zip_url": "https://drive.google.com/uc?export=download&id=1Q9D7xBg3CLFcyFPj6y4wjvzd3pKi8Bbb",
+  "sha256": "53b8d3702590fbbb3ff44efac41d8afbfb02f4b9a023758b758b58e347da17c3"
+}
 
-@{
-    version = "catalogo-v5"
-    zip_url = "https://drive.google.com/uc?export=download&id=1Q9D7xBg3CLFcyFPj6y4wjvzd3pKi8Bbb"
-    sha256 = (Get-FileHash $p -Algorithm SHA256).Hash.ToLower()
-} | ConvertTo-Json | Set-Clipboard
 
 
 
